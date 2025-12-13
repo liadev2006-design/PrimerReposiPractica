@@ -1,3 +1,9 @@
 .divdeEjemplo{
     background-color: inear-gradient(60deg, aquamarine, cadetblue);
 }
+.div2deEjemplo{
+    width: 200px;
+    height: 200px;
+    background-color: inear-gradient(60deg, aquamarine, rgb(1, 78, 81));
+
+}
